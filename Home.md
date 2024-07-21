@@ -9,7 +9,7 @@ Here are the primary prerequisites that need to be carried out during local deve
 
 First, we need to clone our project repository in a directory/path accessible by everyone on the server (e.g., /var/www/aihomework/dev).
 
-**Note:** Create the directory explicitly using 'mkdir aihomeworker' if it does not exist.
+**Note:** Create the directory explicitly using 'mkdir aihomework' if it does not exist.
 
 ```sh
 cd /var/www/aihomework
