@@ -12,6 +12,8 @@ First, we need to clone our project repository in a directory/path accessible by
 **Note:** Create the directory explicitly using 'mkdir aihomework' if it does not exist.
 
 ```sh
+cd /var/www/
+sudo mkdir aihomework
 cd /var/www/aihomework
 sudo git clone <project-url> dev
 cd /var/www/aihomework/dev
