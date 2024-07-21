@@ -3,7 +3,12 @@
 Hello, in this guide, we will walk you through setting up the production CI/CD workflow for our project. Before heading to production, certain prerequisites need to be completed under local development testing.
 
 ## Pre-requisites
-Here are the primary prerequisites that need to be carried out during local development testing:
+Installation prerequisite on the server
+- Nodejs installation [Link Text](https://nodejs.org/en/download/package-manager)
+- Nginx installation
+
+## Steps
+Here are the steps that needs to be carried out during local development testing:
 
 **Clone the Project Repository**
 
