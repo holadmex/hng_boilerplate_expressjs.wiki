@@ -29,7 +29,36 @@ sudo yarn prod
 ```
 On successful installation of the above commands, your application should be up and running and exposed to the default port 8080 using the server's IP address. (e.g http://ipaddress:8080).
 
-*Writing the prod.yml CI/CD Workflow after ensuring that the local development CI/CD workflow runs successfully, we will proceed to write the prod.yml CI/CD workflow and also our 'aihomeworkprod.service' file and also 'startappprod.sh' file  under a specified directory named 'server-script' in the cause of running our prod.yml workflow script below*
+*Writing the prod.yml CI/CD Workflow after ensuring that the local development CI/CD workflow runs successfully, we will proceed to write the prod.yml CI/CD workflow and also our 'aihomeworkprod.service' file, 'startappprod.sh' file which will be opened under 'server-script' directory in our 'hng_boilerplate_expressjs' root directory.
+
+
+'aihomeworkprod.service'
+
+```sh
+[Unit]
+Description=AIHomework-Prod
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/aihomework/prod
+ExecStart=/bin/bash /var/www/aihomework/prod/server-script/startappprod.sh
+#Restart=on-failure
+#RestartSec=20s
+StartLimitInterval=0
+
+[Install]
+WantedBy=multi-user.target
+```
+
+'startappprod.sh'
+
+```sh
+#!/bin/bash
+
+cd /var/www/aihomework/prod/
+/usr/bin/yarn prod
+```
+
 
 ```sh
 name: Build, Test, and Deploy for Prod Branch
@@ -73,15 +102,16 @@ A prod.yml CI/CD workflow should be written on the dev branch and configured to 
 
 After this, an open request has to be created for a deployment merge request to the main branch.
 
-##Additional NB: 
-When working with team Collaboration, it's important to follow these guidelines:
+## Additional NB: 
+When working with team Collaboration, it's important to follow these guidelines below:
 
-Any code merge that takes place should be synchronized by the next teammate who will be pushing a new code change. This ensures that everyone is working with the most recent codebase.
-Always perform a git pull to sync with remote upstream code changes before pushing local commit changes.
+*Any code merge that takes place should be synchronized by the next teammate who will be pushing a new code change. This ensures that everyone is working with the most recent codebase.
+Always perform a git pull to sync with remote upstream code changes before pushing local commit changes.*
 
 
-##Some challenges encountered are:
+## Some challenges encountered in the course of running this project include below comment:
 
 New commit merges from the backend team, which require recurrent code changes in the package.json file to run our CI/CD for both development and production GitHub Actions workflows.
 
+## Conclusion:
 These are all the required installation and steps carried for the successful deployment of this project, to run a smooth and efficient CI/CD workflow.
