@@ -31,7 +31,7 @@ cd /var/www/aihomework/dev
 sudo npm install -g yarn pnpm
 yarn -v
 sudo yarn install
-sudo yarn start (dev)
+sudo yarn start (execution only needed for testing on dev)
 sudo yarn build
 sudo yarn prod
 ```
@@ -74,7 +74,7 @@ WantedBy=multi-user.target
 cd /var/www/aihomework/prod/
 /usr/bin/yarn prod
 ```
-**Create and configure your GitHub Actions Workflow for 'prod.yml' on push to Dev Branch**
+## Create and configure your GitHub Actions Workflow for 'prod.yml' on push to Dev Branch
 
 The below 'prod.yml' CI/CD workflow should be written on the dev branch and configured to trigger no push to the dev branch.
 
