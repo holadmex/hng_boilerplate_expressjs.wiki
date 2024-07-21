@@ -83,8 +83,8 @@ name: Build, Test, and Deploy for Prod Branch
 
 on:
   push:
-    branch:
-      - dev
+    branches:
+      - main
 
 jobs:
   build:
@@ -94,27 +94,27 @@ jobs:
         working-directory: /var/www/aihomework/prod
 
     steps:
-      - name: Pull from github
-        id: pull
+      - name: Pull from GitHub
         run: |
-          git pull origin dev
+          git fetch origin
+          git reset --hard origin/main
 
-      - name: install dependencies
+      - name: Install dependencies
         run: yarn install
 
-      - name: buld the dist
+      - name: Build the dist
         run: yarn build
 
-      - name: setup service file
+      - name: Setup service file
         run: sudo cp server-script/aihomeworkprod.service /etc/systemd/system
 
-      - name: start the app
+      - name: Start the app
         run: |
           sudo systemctl daemon-reload
           sudo systemctl restart aihomeworkprod
 ```
 
-On execution of the above prod server-scrip and prod.yml workflow setup, an open request has to be created for a deployment merge request to the main branch.
+On execution of the above production `server-script` and `prod.yml` workflow setup, an open request has to be created for a deployment merge request to the main branch.
 
 ## Additional NB: 
 When working with team Collaboration, it's important to follow these guidelines below:
