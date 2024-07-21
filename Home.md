@@ -11,11 +11,11 @@ First, we need to clone our project repository in a directory/path accessible by
 
 **Note:** Create the directory explicitly using 'mkdir aihomeworker' if it does not exist.
 
-``sh
+```sh
 cd /var/www/aihomework
 sudo git clone <project-url> dev
 cd /var/www/aihomework/dev
-``
+```
 ## Install Dependencies
 
 **Navigate to the project repository and install the necessary dependencies.**
