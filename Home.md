@@ -27,7 +27,6 @@ cd /var/www/aihomework/dev
 
 **Navigate to the project repository and install the necessary dependencies.**
 ```sh
-Copy code
 cd /var/www/aihomework/dev
 sudo npm install -g yarn pnpm
 yarn -v
@@ -75,7 +74,9 @@ WantedBy=multi-user.target
 cd /var/www/aihomework/prod/
 /usr/bin/yarn prod
 ```
+**Create and configure your GitHub Actions Workflow for 'prod.yml' on push to Dev Branch**
 
+The below 'prod.yml' CI/CD workflow should be written on the dev branch and configured to trigger no push to the dev branch.
 
 ```sh
 name: Build, Test, and Deploy for Prod Branch
@@ -83,7 +84,7 @@ name: Build, Test, and Deploy for Prod Branch
 on:
   push:
     branch:
-      - main
+      - dev
 
 jobs:
   build:
@@ -113,11 +114,7 @@ jobs:
           sudo systemctl restart aihomeworkprod
 ```
 
-**Create and configure your prod.yml on push to Dev Branch**
-
-A prod.yml CI/CD workflow should be written on the dev branch and configured to pushed to the dev branch.
-
-After this, an open request has to be created for a deployment merge request to the main branch.
+On execution of the above prod server-scrip and prod.yml workflow setup, an open request has to be created for a deployment merge request to the main branch.
 
 ## Additional NB: 
 When working with team Collaboration, it's important to follow these guidelines below:
