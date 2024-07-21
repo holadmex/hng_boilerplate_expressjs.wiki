@@ -33,8 +33,16 @@ sudo yarn prod
 ```
 On successful installation of the above commands, your application should be up and running and exposed to the default port 8080 using the server's IP address. (e.g http://ipaddress:8080).
 
-*Writing the prod.yml CI/CD Workflow after ensuring that the local development CI/CD workflow runs successfully, we will proceed to write the prod.yml CI/CD workflow and also our 'aihomeworkprod.service' file, 'startappprod.sh' file which will be opened under 'server-script' directory in our 'hng_boilerplate_expressjs' root directory.
+*While our local development application test is running successfully,*
 
+**NB:** Repeated step function above for dev will be executed for prod using '/var/www/aihomework/' path.
+
+```sh
+sudo git clone <project-url> prod
+cd /var/www/aihomework/prod
+```
+
+Moving on, will proceed to write the prod.yml CI/CD workflow and also our 'aihomeworkprod.service' file, 'startappprod.sh' file which will be created under 'server-script' directory in our 'hng_boilerplate_expressjs' root directory.
 
 'aihomeworkprod.service'
 
