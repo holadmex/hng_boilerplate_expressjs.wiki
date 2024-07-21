@@ -4,7 +4,7 @@ Hello, in this guide, we will walk you through setting up the production CI/CD w
 
 ## Pre-requisites
 Installation prerequisite on the server
-- Nodejs installation [Link Text](https://nodejs.org/en/download/package-manager)
+- Nodejs/Npm installation [Link Text](https://nodejs.org/en/download/package-manager)
 - Nginx installation
 
 ## Steps
