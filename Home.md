@@ -123,7 +123,7 @@ When working with team Collaboration, it's important to follow these guidelines 
 Always perform a git pull to sync with remote upstream code changes before pushing local commit changes.*
 
 
-## Some challenges encountered in the course of running this project include below comment:
+## Challenges encountered in the course of running this project include below comment:
 
 New commit merges from the backend team, which require recurrent code changes in the `package.json` file to run our CI/CD for both development and production workflows on GitHub Actions.
 
