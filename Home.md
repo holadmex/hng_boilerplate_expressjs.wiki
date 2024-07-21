@@ -46,7 +46,7 @@ sudo git clone <project-url> prod
 cd /var/www/aihomework/prod
 ```
 
-Moving on, will proceed to write the `prod.yml` CI/CD workflow and also our `aihomeworkprod.service` file, `startappprod.sh` file which will be created under `server-script` directory in our `hng_boilerplate_expressjs` root directory.
+Moving on, will proceed to write the `prod.yml` CI/CD workflow, and also create our `aihomeworkprod.service` file, `startappprod.sh` file which will be created under `server-script` directory in our `hng_boilerplate_expressjs` root directory.
 
 `aihomeworkprod.service`
 
