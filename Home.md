@@ -76,7 +76,7 @@ cd /var/www/aihomework/prod/
 ```
 ## Create and configure your GitHub Actions Workflow for `prod.yml` on push to Dev Branch
 
-The below `prod.yml` CI/CD workflow should be written on the dev branch and configured to trigger no push to the dev branch.
+The below `prod.yml` CI/CD workflow should be written in the `dev branch` and configured to trigger no push to the dev branch.
 
 ```sh
 name: Build, Test, and Deploy for Prod Branch
@@ -97,7 +97,7 @@ jobs:
       - name: Pull from github
         id: pull
         run: |
-          git pull origin prod
+          git pull origin dev
 
       - name: install dependencies
         run: yarn install
